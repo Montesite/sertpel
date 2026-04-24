@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.sertpel.com.br/sitemap.xml

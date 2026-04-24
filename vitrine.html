@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vitrine — Sertpel</title>
+  <meta name="description" content="Vitrine online da Sertpel — confira nosso catálogo completo de produtos de higiene, limpeza e descartáveis.">
+  <meta name="robots" content="index, follow">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/logo.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="vitrine-page">
+
+  <!-- ═══════════ HEADER ═══════════ -->
+  <header id="header">
+    <div class="header-inner container">
+      <a href="index.html" class="header-logo">
+        <div class="logo-wrap">
+          <img src="images/logo.png" alt="Sertpel Higiene e Limpeza">
+        </div>
+      </a>
+
+      <nav id="desktopNav" aria-label="Menu principal">
+        <a href="index.html#inicio"    class="nav-link">Início</a>
+        <a href="index.html#sobre"     class="nav-link">Sobre</a>
+        <a href="index.html#produtos"  class="nav-link">Produtos</a>
+        <a href="index.html#empresa"   class="nav-link">Empresa</a>
+        <a href="index.html#segmentos" class="nav-link">Segmentos</a>
+        <a href="index.html#contato"   class="nav-link">Contato</a>
+        <a href="vitrine.html"         class="nav-link active">
+          <i class="fas fa-store"></i> Vitrine
+        </a>
+        <a href="https://wa.me/5516999999999" class="btn-nav-cta" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i> Solicitar orçamento
+        </a>
+      </nav>
+
+      <button id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Overlay mobile -->
+  <div id="navOverlay" aria-hidden="true"></div>
+
+  <!-- Menu mobile -->
+  <nav id="navMenu" aria-label="Menu mobile">
+    <button id="navClose" aria-label="Fechar menu"><i class="fas fa-times"></i></button>
+    <div class="mob-logo">
+      <img src="images/logo.png" alt="Sertpel">
+    </div>
+    <a href="index.html#inicio"    class="nav-link">Início</a>
+    <a href="index.html#sobre"     class="nav-link">Sobre</a>
+    <a href="index.html#produtos"  class="nav-link">Produtos</a>
+    <a href="index.html#empresa"   class="nav-link">Empresa</a>
+    <a href="index.html#segmentos" class="nav-link">Segmentos</a>
+    <a href="index.html#contato"   class="nav-link">Contato</a>
+    <a href="vitrine.html"         class="nav-link active"><i class="fas fa-store"></i> Vitrine</a>
+    <a href="https://wa.me/5516999999999" class="nav-wpp-mob" target="_blank" rel="noopener">
+      <i class="fab fa-whatsapp"></i> Falar no WhatsApp
+    </a>
+  </nav>
+
+  <!-- ═══════════ VITRINE ═══════════ -->
+  <main class="vitrine-main">
+    <iframe
+      id="vitrineIframe"
+      src="https://sertpel.egestor.com.br/vitrine/"
+      style="width:100%; height:800px; border:none;"
+      title="Vitrine Sertpel"
+      allowfullscreen
+    ></iframe>
+  </main>
+
+  <!-- WhatsApp flutuante -->
+  <a href="https://wa.me/5516999999999" class="wpp-float" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Rodapé MonteSite -->
+  <div id="montesite-footer-badge"></div>
+  <script src="https://vaabpicspdbolvutnscp.supabase.co/functions/v1/get-footer-iframe"></script>
+
+  <script src="script.js"></script>
+  <script>
+    /* ── Calcula altura do iframe dinamicamente ── */
+    function setVitrineHeight() {
+      var iframe = document.getElementById('vitrineIframe');
+      if (!iframe) return;
+      iframe.style.height = (window.innerHeight - 80 - 63) + 'px';
+    }
+    window.addEventListener('resize', setVitrineHeight);
+    setVitrineHeight();
+  </script>
+</body>
+</html>
