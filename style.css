@@ -776,6 +776,53 @@ a { text-decoration: none; color: inherit; }
 }
 .seg-item:hover i { transform: scale(1.1); }
 
+/* ── DOCUMENTAÇÃO E ALVARÁS ─────────────────────────────────── */
+.section-documentos { background: var(--off-white); }
+
+.doc-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.doc-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 32px;
+}
+
+.doc-card h3 {
+  font-family: var(--font-head);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 12px;
+}
+
+.doc-card-intro {
+  font-size: .88rem;
+  color: var(--text-soft);
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.doc-list { list-style: none; display: flex; flex-direction: column; gap: 14px; }
+.doc-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: .88rem;
+  color: var(--text-soft);
+  line-height: 1.7;
+}
+.doc-list li i { color: var(--green); font-size: .8rem; flex-shrink: 0; margin-top: 5px; }
+.doc-list li strong { color: var(--text-dark); }
+
+@media (max-width: 720px) {
+  .doc-grid { grid-template-columns: 1fr; }
+}
+
 /* ── CTA ─────────────────────────────────────────────────────── */
 .section-cta {
   background:
